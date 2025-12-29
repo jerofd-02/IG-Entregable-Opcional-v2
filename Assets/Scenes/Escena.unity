@@ -16282,7 +16282,7 @@ Transform:
   m_GameObject: {fileID: 935871667}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.6, z: 0}
+  m_LocalPosition: {x: 0, y: -0.843, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -16347,7 +16347,7 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_SpriteSortPoint: 1
+  m_SpriteSortPoint: 0
 --- !u!95 &935871670
 Animator:
   serializedVersion: 7
@@ -16388,8 +16388,8 @@ CharacterController:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Height: 0.27
-  m_Radius: 0.1
+  m_Height: 2
+  m_Radius: 0.5
   m_SlopeLimit: 45
   m_StepOffset: 0.3
   m_SkinWidth: 0.08
@@ -16407,7 +16407,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ad7902f64951f940a4d9dfb3e4f1969, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovementScript
-  speed: 2
+  speed: 5
 --- !u!1001 &936241725
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -41735,13 +41735,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2099726871}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.30070576, y: 0, z: 0, w: 0.953717}
-  m_LocalPosition: {x: 0, y: 0.4, z: -0.5}
+  m_LocalRotation: {x: 0.20529668, y: 0.028795708, z: 0.034472696, w: 0.97766846}
+  m_LocalPosition: {x: 0, y: 0.25, z: -0.75}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 935871668}
-  m_LocalEulerAnglesHint: {x: 35, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 23.543, y: 4.408, z: 4.958}
 --- !u!114 &2099726875
 MonoBehaviour:
   m_ObjectHideFlags: 0
