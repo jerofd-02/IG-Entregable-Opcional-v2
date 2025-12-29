@@ -39,7 +39,7 @@ public class PlayerAnimation : MonoBehaviour
             animator.SetFloat("LastZ", v);
 
             Vector3 movement = input.normalized * speed * Time.deltaTime;
-            transform.Translate(movement, Space.World);
+            transform.position += movement;
         }
         else
         {

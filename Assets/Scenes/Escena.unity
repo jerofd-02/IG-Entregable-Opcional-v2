@@ -16285,7 +16285,8 @@ Transform:
   m_LocalPosition: {x: 0, y: -0.6, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 2099726874}
   m_Father: {fileID: 2071637266}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &935871669
@@ -16346,7 +16347,7 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_SpriteSortPoint: 0
+  m_SpriteSortPoint: 1
 --- !u!95 &935871670
 Animator:
   serializedVersion: 7
@@ -19878,7 +19879,6 @@ GameObject:
   - component: {fileID: 1111165738}
   - component: {fileID: 1111165737}
   - component: {fileID: 1111165736}
-  - component: {fileID: 1111165740}
   m_Layer: 0
   m_Name: Capsule
   m_TagString: Untagged
@@ -19981,28 +19981,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 2071637266}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!95 &1111165740
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1111165735}
-  m_Enabled: 0
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: f2e3a1824bac2c34bad3a0af6217ed76, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
 --- !u!1001 &1113488676
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -41157,7 +41135,6 @@ Transform:
   m_Children:
   - {fileID: 1111165739}
   - {fileID: 935871668}
-  - {fileID: 2099726874}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &2071637267
@@ -41176,7 +41153,7 @@ MonoBehaviour:
   walkSpeed: 2
   runSpeed: 4
   jumpPower: 0
-  gravity: 90
+  gravity: 10
   lookSpeed: 2
   lookXLimit: 45
   defaultHeight: 2
@@ -41684,7 +41661,6 @@ GameObject:
   - component: {fileID: 2099726873}
   - component: {fileID: 2099726872}
   - component: {fileID: 2099726875}
-  - component: {fileID: 2099726876}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -41759,13 +41735,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2099726871}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.5, z: -1}
+  m_LocalRotation: {x: 0.30070576, y: 0, z: 0, w: 0.953717}
+  m_LocalPosition: {x: 0, y: 0.4, z: -0.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2071637266}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Father: {fileID: 935871668}
+  m_LocalEulerAnglesHint: {x: 35, y: 0, z: 0}
 --- !u!114 &2099726875
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -41810,20 +41786,6 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
---- !u!114 &2099726876
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2099726871}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 99fd1de764ae3174da876b0f86f63607, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CameraFollow
-  player: {fileID: 2071637266}
-  offset: {x: 0, y: 1, z: -4}
 --- !u!1001 &2101614438
 PrefabInstance:
   m_ObjectHideFlags: 0
