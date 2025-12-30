@@ -6,15 +6,15 @@ using UnityEngine;
 public class PlayerMovement : MonoBehaviour
 {
     public Camera playerCamera;
-    public float walkSpeed = 6f;
-    public float runSpeed = 12f;
-    public float jumpPower = 7f;
-    public float gravity = 10f;
-    public float lookSpeed = 2f;
-    public float lookXLimit = 45f;
-    public float defaultHeight = 2f;
-    public float crouchHeight = 1f;
-    public float crouchSpeed = 3f;
+    public float walkSpeed = 1.2f;
+    public float runSpeed = 2.4f;
+    public float jumpPower = 0f;
+    public float gravity = 2f;
+    public float lookSpeed = 0.4f;
+    public float lookXLimit = 9f;
+    public float defaultHeight = 0.33f;
+    public float crouchHeight = 0.2f;
+    public float crouchSpeed = 0.6f;
 
     private Vector3 moveDirection = Vector3.zero;
     private float rotationX = 0;
