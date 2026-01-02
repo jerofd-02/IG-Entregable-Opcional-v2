@@ -20530,6 +20530,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MovementScript
   speed: 2
   attackDuration: 0.5
+  attackSound: {fileID: 8300000, guid: 2dd5d63ab6fdb34428ee1d7e65393092, type: 3}
 --- !u!54 &935871673
 Rigidbody:
   m_ObjectHideFlags: 0

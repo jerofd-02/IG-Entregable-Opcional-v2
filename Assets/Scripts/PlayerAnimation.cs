@@ -4,14 +4,23 @@ public class PlayerAnimation : MonoBehaviour
 {
     public float speed = 5f;
     public float attackDuration = 0.5f;
+    public AudioClip attackSound;
 
     private Animator animator;
+    private AudioSource audioSource;
     private bool isAttacking = false;
     private float attackTimer = 0f;
 
     void Start()
     {
         animator = GetComponent<Animator>();
+        audioSource = GetComponent<AudioSource>();
+
+        if (audioSource == null)
+        {
+            audioSource = gameObject.AddComponent<AudioSource>();
+            audioSource.playOnAwake = false;
+        }
 
         if (animator == null)
         {
@@ -25,11 +34,9 @@ public class PlayerAnimation : MonoBehaviour
 
     void Update()
     {
-        if ((Input.GetMouseButtonDown(0) || Input.GetKeyDown(KeyCode.J)) && !isAttacking)
+        if (!isAttacking && (Input.GetMouseButtonDown(0) || Input.GetKeyDown(KeyCode.J)))
         {
-            isAttacking = true;
-            attackTimer = attackDuration;
-            animator.SetTrigger("Attack");
+            Attack();
         }
 
         if (isAttacking)
@@ -73,6 +80,19 @@ public class PlayerAnimation : MonoBehaviour
             animator.SetBool("isMoving", false);
             animator.SetFloat("MoveX", 0f);
             animator.SetFloat("MoveZ", 0f);
+        }
+    }
+
+    void Attack()
+    {
+        isAttacking = true;
+        attackTimer = attackDuration;
+        animator.SetTrigger("Attack");
+
+        if (attackSound != null && audioSource != null)
+        {
+            audioSource.Stop();
+            audioSource.PlayOneShot(attackSound);
         }
     }
 }
